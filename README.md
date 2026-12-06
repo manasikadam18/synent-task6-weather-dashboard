@@ -49,10 +49,9 @@ synent-task6-weather-dashboard/
 ├── README.md
 │
 └── screenshots/
-    ├── weather-dashboard-desktop.png
-    ├── weather-dashboard-mobile.png
-    ├── weather-forecast.png
-    └── weather-dark-mode.png
+    ├── Desktop_Mode.png
+    ├── Mobile_Mode.png
+    ├── Desktop_Dark_Mode.png
 ```
 
 ## How to Run
